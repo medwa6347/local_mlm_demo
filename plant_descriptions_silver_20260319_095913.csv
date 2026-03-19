@@ -1,0 +1,536 @@
+eiap_plant_id,preset,prompt,llm_output
+219,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 219: 'Belden' (Belden, CA, Plumas)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=North Fork Feather River; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=117.90 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix:  (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 219: 'Belden', located in Belden, CA within Plumas sector.
+- Regulated under the Western Systems Coordinating Council (NERC Region).
+- Operates as part of the California Independent System Operator's balancing authority.
+- Utilizes water from North Fork Feather River for electric utility purposes.
+- Transmission ownership by Pacific Gas & Electric Co, with a 230kV grid voltage system and no energy storage or ash impoundments present.
+- Fleet comprises one hydroelectric turbine generator asset totaling 117.9 MW nameplate capacity.
+- Majority of the generation fleet is from Hydroelectric Turbines, with all units over 25 years old and operational status undisclosed in data provided.
+- Energy sources include water for conventional hydro turbine, wave buoy technology, current technology, and tidal technology; however, specifics on age distribution or operating mix are not available due to lack of detailed information.
+- No emissions control devices reported for this plant within the given context."
+382,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 382: 'R C Kirkwood' (Groveland, CA, Tuolumne)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Hetch Hetchy Reservoir; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=City & County of San Francisco; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=127.30 MW.
+- Generator types (top counts): Hydroelectric Turbine (3)
+- Generator age buckets (overall): >25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (3)
+- Generator type age detail: Hydroelectric Turbine ages(>25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 382 is named 'R C Kirkwood' and located in Groveland, CA within Tuolumne.
+- Classified under the Electric Utility sector with a regulatory status as Regulated.
+- Part of Western Systems Coordinating Council (NERC Region) and falls under California Independent System Operator for balancing authority.
+- Hetch Hetchy Reservoir serves as its primary water source, aligning with NAICS code 22.
+- Transmission operations are managed by City & County of San Francisco without energy storage facilities or ash impoundment present (lined).
+- Fleet consists of three hydroelectric turbine generators totaling a nameplate capacity of 127.30 MW, with all units exceeding the age threshold of over 25 years and currently in operation (either commercial service or out of service less than 365 days).
+- The plant's energy source is primarily water utilized by conventional hydroelectric turbines; it also incorporates wave buoy, current, and tidal hydrokinetic technologies.
+- Emissions controls are not specified in the provided context for this facility."
+388,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 388: 'Pilot Knob' (Winterhaven, CA, Imperial)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Imperial Irrigation District; water_source=Canal Filtered; primary_purpose_naics=22; grid_voltage_kv=92.0; transmission_owner=Imperial Irrigation District; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=33.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (2)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (2)
+- Generator type age detail: Hydroelectric Turbine ages(>25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 388: 'Pilot Knob', located in Winterhaven, CA within the Imperial sector.
+- Regulated by regulatory status and part of Western Systems Coordinating Council (NERC Region).
+- Operates under the balancing authority of Imperial Irrigation District with Canal as water source for electricity generation.
+- Primary purpose aligns with NAICS code 22, indicative of Electric Utilities sector activities.
+- Transmission infrastructure is owned by Imperial Irrigation District and operates at grid voltage level of 92 kV.
+- Generator fleet consists of two Hydroelectric Turbines; total capacity stands at 33 MW with all units operating, none being decommissioned or retired.
+- Emissions controls not specified in the provided context for 'Pilot Knob' plant assets."
+397,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 397: 'Franklin (CA)' (Beverley Hills, CA, Los Angeles)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Los Angeles Department of Water and Power; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=4.8; transmission_owner=Los Angeles Department of Water & Power; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix:  (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 397 is located in Beverley Hills and Los Angeles, CA.
+- Categorized under Electric Utility sector with regulatory status as Regulated.
+- Part of the Western Systems Coordinating Council (NERC region).
+- Managed by the Los Angeles Department of Water and Power for balancing authority.
+- Sourced water from a Municipality without energy storage or ash impoundment facilities.
+- Houses 1 generator asset with a total nameplate capacity of 2.00 MW, primarily hydroelectric turbine type.
+- Majority (1) of generators are over 25 years old and operational.
+- Generator fleet is powered by water at conventional hydroelectric technology sources.
+- No emissions controls devices or pollutants data available for Plant ID 397 in the input provided."
+410,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 410: 'McSwain' (Snelling, CA, Mariposa)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Lake Mcswain-Merced River; primary_purpose_naics=22; grid_voltage_kv=70.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=9.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 410: 'McSwain', located in Snelling, CA within Mariposa.
+- Sector and purpose categorization: Independent Power Producer; primary NAICS code is 22 for Water Transportation & Related Facilities.
+- Regulatory status: Non-regulated entity under Western Systems Coordinating Council (NERC Region).
+- Balancing Authority: Operates within the California Independent System Operator grid management framework.
+- Transmission Ownership and Specifications: Power transmitted over a 70 kV line, owned by Pacific Gas & Electric Company.
+- Energy Generation Assets: Consists of one hydroelectric turbine asset with an installed nameplate capacity of 9 MW.
+- Generator Fleet Composition: Hydroelectric Turbines are the predominant type; age distribution shows a single unit over 25 years old, currently operating (either in service or recently out of service).
+- Energy Source Mix for Generation: Primarily utilizes water from Lake McSwain and Merced River through hydrokinetic technologies.
+- Emissions Controls Status: No emissions control devices reported; no specific age distribution provided due to lack of data on this aspect in the input context."
+629,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 629: 'G E Turner' (Enterprise, FL, Volusia)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Progress Energy Florida; water_source=Lake Monroe; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Duke Energy Florida, Inc; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - 'G E Turner' Plant ID 629 located in Enterprise, FL within Volusia sector.
+- Operates under a Regulated status by the Southeastern Electric Reliability Council (SERC).
+- Managed as part of Progress Energy Florida and utilizes Lake Monroe for water source supply.
+- Primary industry classification falls into NAICS 22, indicating electric utility services.
+- The plant is designed to handle grid voltages up to 115 kV with no energy storage facilities present.
+- Duke Energy Florida holds ownership over the transmission infrastructure of 'G E Turner'.
+- There are currently no ash impoundments at this facility; however, lining for such structures exists (X).
+- No generator fleet data available in input dataset.
+- Emissions control information not provided within the given context."
+839,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 839: 'Scott Flat' (Nevada City, CA, Nevada)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Deer Creek; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 839: 'Scott Flat', Nevada City, CA, regulated by the California Independent System Operator.
+- Sector: Independent Power Producer; Non-Combined Heat and Power (NCHP).
+- Regulatory Status: Non-regulated within NERC region Western Systems Coordinating Council.
+- Water Source for Generators: Deer Creek.
+- Primary Purpose NAICS Code: 22, indicating utilities industry activities.
+- Transmission Owner: Pacific Gas & Electric Co; Grid Voltage Operates at 12.0 kV.
+- Energy Storage: No energy storage implemented (N).
+- Ash Impoundment: Not present or unlined with an 'X' marker for the lack of such a feature.
+- Generator Fleet Composition: One hydroelectric turbine generator asset, total nameplate capacity at 1 MW.
+- Hydroelectric Turbine Dominates Generator Types; one unit identified in >25 years old age bucket (>25).
+- Operating Status Mix for Generators: All generators are operating and not out of service beyond a year (Operating).
+- Energy Sources Used by the Plant: Primarily water from Deer Creek, utilizing hydrokinetic technologies. No emissions control devices reported in input data."
+1585,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 1585: 'Exelon Edgar LLC' (Weymouth, MA, Norfolk)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; primary_purpose_naics=22; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 1585 is identified as 'Exelon Edgar LLC', located in Weymouth, MA.
+- Operates within the Independent Power Producer sector and does not engage in Combined Heat and Power production.
+- Classified under Non-regulated status by regulatory standards.
+- Part of the Northeast Power Coordinating Council's region for energy coordination.
+- Primary industry classification falls under NAICS code 22, which pertains to Electric Utilities.
+- The facility has an ash impoundment with a lined containment system (ash_impoundment_lined=X).
+- No generator rows are present in the input data for this plant' market analysis:
+
+1) Exelon Edgar LLC is situated within Weymouth, MA, and falls under Norfolk.
+2) The company operates as an Independent Power Producer without Combined Heat and Power capabilities.
+3) It holds a Non-regulated status in its regulatory framework.
+4) Exelon Edgar LLC is part of the Northeast Power Coordinating Council's region, indicating regional energy coordination involvement.
+5) The primary economic activity aligns with NAICS code 22 for Electric Utilities operations.
+6) An ash impoundment at this facility is lined to prevent environmental contaminas."
+2227,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 2227: 'Jeffrey' (Brady, NE, Lincoln)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=Platte River; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Nebraska Public Power District; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=21.60 MW.
+- Generator types (top counts): Hydroelectric Turbine (2)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (2)
+- Generator type age detail: Hydroelectric Turbine ages(>25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 2227: 'Jeffrey', located in Brady, NE; part of the Lincoln Electric System.
+- Sector: Electric Utility within Midwest Reliability Organization's Southwest Power Pool balancing authority.
+- Regulatory Status: Jeffrey is a regulated entity under Nebraska Public Power District ownership.
+- Water Source & Purpose: Platte River provides water for hydroelectric power generation, with primary purpose classified as 22 (Utility Services).
+- Transmission Voltage: Operates at a grid voltage of 115 kV; no energy storage facilities present and lacks ash impoundment.
+- Generator Fleet: Consists of two assets totaling 21.60 MW, both Hydroelectric Turbines with ages over 25 years in operation or out for less than a year.
+- Energy Source Diversity: Utilizes water from Conventional Hydroelectric Technology and hydrokinetic methods (wave buoys, currents, tides) as primary energy sources.
+- Emissions Controls: No emissions control devices reported; both generators are operational with no age or status specified for controls in the provided context."
+2453,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 2453: 'Carlsbad' (Carlsbad, NM, Eddy)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=69.0; transmission_owner=Southwestern Public Service Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 2453, named 'Carlsbad', located in Carlsbad, NM, Eddy.
+- Operates within the Electric Utility sector and is a Regulated entity under Midwest Reliability Organization (MRO) jurisdiction.
+- Connected to Southwest Power Pool's Balancing Authority network with primary purpose classified as 22 in NAICS code.
+- Transmission lines owned by Southwestern Public Service Co, operating at a grid voltage of 69 kV.
+- Does not have an energy storage system or ash impoundment facilities present on site (N).
+
+Since no generator rows are found for Plant ID 2453:
+
+- No specific data available regarding the composition and status mix of generators at 'Carlsbad'.
+
+Given that there is no emissions control information in the input data, we cannot provide details on device types or pollutants covered. However:
+
+- Lacking detailed emission controls data for Plant ID 2453; specifics about devices and pollutants are not available from provided context."
+7082,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7082: 'Harry Allen' (Las Vegas, NV, Clark)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Nevada Power Company; water_source=Wells; primary_purpose_naics=22; grid_voltage_kv=525.0; transmission_owner=Nevada Power Co; energy_storage=N; ash_impoundment_lined=X
+- Generators: 5 assets; total_nameplate_capacity=745.00 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (2), Gas Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): 11-25 (4), >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (5)
+- Generator energy sources (top): Natural Gas (5)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(11-25:2); Gas Turbine ages(11-25:1, >25:1); Combined Cycle Steam Turbine ages(11-25:1)
+- Emissions controls: 2 device assets.
+- Pollutants covered (device counts by non-empty control IDs): NOx (2)
+- Control device types (top counts): Selective catalytic reduction (2)
+- Control age buckets (overall): 11-25 (2)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Control type age detail: Selective catalytic reduction ages(11-25:2)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 7082: 'Harry Allen', Las Vegas, NV, Clark
+
+- Sector: Electric Utility; Regulatory Status: Regulated
+
+- NAICS Code: 22 (Electrical Power Generation)
+
+- Western Systems Coordinating Council Region: West
+
+- Balancing Authority: Nevada Power Company
+
+- Water Source for Cooling: Wells
+
+- Primary Purpose Voltage: 525 kV Transmission Line Ownership by Nevada Power Co.
+
+- No Energy Storage Capabilities (N)
+
+- Lined Ash Impoundment Present (X)
+
+- Generator Fleet Composition: Total Assets - 5; Nameplate Capacity - 745 MW
+
+    - Types and Counts: Combined Cycle Combustion Turbine (2), Gas Turbine (2), Combined Cycle Steam Turbine (1)
+
+- Generator Age Distribution: Majority in the range of 11 to 25 years; One unit over 25 years old
+
+    - Operating Status Mix: All units are either operating or out of service for less than a year.
+
+- Energy Source Dominance: Natural Gas (All generators)
+
+- Generator Type Age Detailing: Combined Cycle Turbine majority in the 11 to 25 years range; Steam turbine and one gas turbine also within this age bracket
+
+- Emissions Controls Information: Total Devices - 2, Pollutants Covered - NOx (2 devices)
+
+    - Device Types Leading in Emission Reduction: Selective Catalytic Reduction ("
+7307,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7307: 'Redding Power' (Redding, CA, Shasta)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Balancing Authority of Northern California; water_source=City Of Redding; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=City of Redding - (CA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 6 assets; total_nameplate_capacity=183.10 MW.
+- Generator types (top counts): Gas Turbine (3), Combined Cycle Combustion Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): >25 (4), 11-25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (6)
+- Generator energy sources (top): Natural Gas (6)
+- Generator type age detail: Gas Turbine ages(>25:3); Combined Cycle Combustion Turbine ages(11-25:2); Combined Cycle Steam Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 7307: 'Redding Power', located in Redding, CA within the Shasta sector.
+- Categorized under Electric Utility with regulatory status as Regulated and part of Western Systems Coordinating Council's NERC region.
+- Balances power through Northern California's authority; sourced water from City Of Redding.
+- Primary purpose aligns with NAICS code 22, operating at a grid voltage of 115 kV.
+- Ownership lies with the City of Redding in CA for transmission purposes and lacks energy storage facilities or ash impoundments.
+- Generator fleet comprises 6 assets totaling 183.10 MW capacity: Gas Turbine (3), Combined Cycle Combustion Turbine (2), Combined Cycle Steam Turbine (1).
+- Age distribution of generators shows majority over 25 years with a mix of units aged between 11 and 25.
+- Majority operating status for the generator fleet is active, either in commercial service or recently out of service.
+- Natural Gas dominates as energy source across all generator types.
+- No emissions control devices identified within this plant's data set; generators are categorized by type and age without specific pollutant coverage details."
+7955,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7955: 'Elk City Station' (Bennington, NE, Douglas)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Omaha Public Power District; energy_storage=N; ash_impoundment_lined=X
+- Generators: 8 assets; total_nameplate_capacity=6.40 MW.
+- Generator types (top counts): Internal Combustion Engine (8)
+- Generator age buckets (overall): 11-25 (8)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (7),  (1)
+- Generator energy sources (top): Landfill Gas (8)
+- Generator type age detail: Internal Combustion Engine ages(11-25:8)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 7955: 'Elk City Station', located in Bennington, NE within Douglas.
+- Categorized as part of the Electric Utility sector and falls under Regulated status by regulatory bodies such as Midwest Reliability Organization (MRO) and Southwest Power Pool (SPP).
+- Operates at a grid voltage level of 13.8 kV, with Omaha Public Power District owning its transmission infrastructure. No energy storage or ash impoundment facilities are present.
+- The plant's generator fleet consists exclusively of Internal Combustion Engine (ICE) types totaling eight assets; these generators have a combined nameplate capacity of 6.40 MW and predominantly fall within the age range of 11 to 25 years, with all being currently operational.
+- Landfill Gas is identified as the primary energy source for this plant's generator fleet, underscoring its commitment to renewable energy utilization from waste management processes.
+- No specific emissions control devices are mentioned in the provided context; however, given that there are no emission controls listed and considering industry standards, it may be inferred but not explicitly stated within these facts."
+8037,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 8037: 'Clifton' (Clifton, KS, Washington)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=Wells; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Sunflower Electric Power Corp; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=87.50 MW.
+- Generator types (top counts): Gas Turbine (1), Internal Combustion Engine (1)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1), Standby (or inactive reserve); i.e., not normally used, but available for service (1)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (1), Natural Gas (1)
+- Generator type age detail: Gas Turbine ages(>25:1); Internal Combustion Engine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 8037 'Clifton' is located in Clifton, KS, Washington.
+- It operates within the Electric Utility sector and falls under a Regulated status with Midwest Reliability Organization oversight.
+- The Balancing Authority for this plant is Southwest Power Pool, which also owns Sunflower Electric Power Corp as the Transmission Owner.
+- Water sourcing at 'Clifton' involves wells rather than surface water or other sources.
+- Primary purpose under NAICS code 22 aligns with Electrical Power Generation and Distribution activities.
+- The plant has a grid voltage of 115 kV, indicating its capacity for long-distance power transmission without significant losses.
+- 'Clifton' houses two generators totaling an installed nameplate capacity of 87.50 MW.
+- Generator fleet consists of one Gas Turbine and one Internal Combustion Engine type; both are over the age bucket >25 years, with only one in operation (1) and another on standby status (1).
+- The primary energy sources for these generators include Distillate Fuel Oil and Natural Gas.
+- Emissions controls data is not available for Plant ID 8037 'Clifton'."
+10108,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10108: 'Hampton Facility' (Hampton, NH, Rockingham)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=313; grid_voltage_kv=34.5; transmission_owner=Unitil Energy Systems; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Gas Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Natural Gas (1)
+- Generator type age detail: Gas Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 10108 is located in Hampton, NH within the Rockingham sector.
+- It operates under Industrial and Combined Heat and Power classification.
+- Non-regulated by any specific environmental agency (NERC).
+- Part of the Northeast Power Coordinating Council region.
+- Balancing authority managed by ISO New England Inc.
+- Primary purpose falls under NAICS code 313, indicating industrial activity with no energy storage capabilities or ash impoundments present at this facility.
+- The plant's transmission line voltage is rated at 34.5 kV.
+- Owned and operated by Unitil Energy Systems for the distribution of electricity.
+- Features a fleet consisting solee: one gas turbine generator, totaling an output capacity of 5.00 MW.
+- The majority of its generation assets are Gas Turbines (1), with no other types present.
+- Generator age is categorized under the >25 years bucket, indicating a single asset in this category at Plant ID 10108.
+- All generators currently operate either commercially or have been out of service for less than one year.
+- Natural Gas serves as the primary energy source fueling the plant's generator fleet.
+- No specific emissions control devices are reported within the provided data set, implying a lack of documented pollutant emission controls at this facility."
+10155,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10155: 'Brasfield' (Petersburg, VA, Chesterfield)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; water_source=Appomattox River; primary_purpose_naics=22; grid_voltage_kv=34.0; transmission_owner=Virginia Electric & Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.90 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>"," - Plant ID 10155 is named 'Brasfield' and located in Petersburg, VA with a Chesterfield address.
+- It operates as an Independent Power Producer under the Southeastern Electric Reliability Council (SERC) region within PJM Interconnection balancing authority.
+- Utilizes water from Appomattox River for its primary purpose classified in NAICS code 22, with a grid voltage of 34 kV.
+- The transmission is owned by Virginia Electric & Power Co and the plant does not have an energy storage system nor ash impoundment facilities.
+- Brasfield's generator fleet consists of one asset: Hydroelectric Turbine, contributing to its total nameplate capacity of 2.90 MW.
+- The sole hydroelectric turbine in operation is over 25 years old and operates without emissions control devices based on the provided data."

@@ -1,0 +1,24 @@
+Local LLM describer prompt
+
+We're going to create a power plant descriptor.  
+
+We've three files in our folder: plant, generator and emissions control.  
+
+The plant table is one-row-per-power plant, generator one-row-per-generator, and the emissions control table is one-row-per-emissions control device.  
+
+A plant is defined by categorical characteristics on the plant table, as well as the number, type and age of the generator and emissions control assets located at it.  
+
+The eiap_plant_id field in the plant table is our primary identifier, present in both the generator and emissions control tables as a foreign key, so our easy relational structure will enable us to know all this from these tables.  
+
+You'll analyze each table for the appropriate categorical data that seem to meet our descriptive requirements.  Then, once confirmed, You'll generate a python script that generates a plant-by-plant set of bullets that contextually describe the plant along those categorical lines.  
+
+These contextuals will be delivered as part of a prompt payload to be delivered to a local LLM located at C:\models\Phi-3-mini-4k-instruct-q4.gguf requesting descriptions that target a technical audience.  
+
+Your program will have modifiable "bronze, silver and gold" parameter sets that control the behavior of C:\models\Phi-3-mini-4k-instruct-q4.gguf so as to best calibrate processing time vs. output quality.  
+
+The program's output will be a one-row-per-plant .csv file containing both the generated prompt and the LLM description output.  The filename will include the "bronze, silver or gold" parameter set used in it's creation.
+
+The script will be designed to process all plants, however it will include a testing parameter so that a small, randomized sample of 100 plants can be processed.  
+
+The script will access the local Phi-3 model via llama-cpp-python.  If we need to install additional python libraries, we can.
+

@@ -1,0 +1,2331 @@
+eiap_plant_id,preset,prompt,llm_output
+219,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 219: 'Belden' (Belden, CA, Plumas)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=North Fork Feather River; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=117.90 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix:  (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+382,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 382: 'R C Kirkwood' (Groveland, CA, Tuolumne)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Hetch Hetchy Reservoir; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=City & County of San Francisco; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=127.30 MW.
+- Generator types (top counts): Hydroelectric Turbine (3)
+- Generator age buckets (overall): >25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (3)
+- Generator type age detail: Hydroelectric Turbine ages(>25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+388,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 388: 'Pilot Knob' (Winterhaven, CA, Imperial)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Imperial Irrigation District; water_source=Canal Filtered; primary_purpose_naics=22; grid_voltage_kv=92.0; transmission_owner=Imperial Irrigation District; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=33.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (2)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (2)
+- Generator type age detail: Hydroelectric Turbine ages(>25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+397,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 397: 'Franklin (CA)' (Beverley Hills, CA, Los Angeles)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Los Angeles Department of Water and Power; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=4.8; transmission_owner=Los Angeles Department of Water & Power; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix:  (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+410,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 410: 'McSwain' (Snelling, CA, Mariposa)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Lake Mcswain-Merced River; primary_purpose_naics=22; grid_voltage_kv=70.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=9.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+629,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 629: 'G E Turner' (Enterprise, FL, Volusia)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Progress Energy Florida; water_source=Lake Monroe; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Duke Energy Florida, Inc; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+839,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 839: 'Scott Flat' (Nevada City, CA, Nevada)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Deer Creek; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+1585,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 1585: 'Exelon Edgar LLC' (Weymouth, MA, Norfolk)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; primary_purpose_naics=22; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+2227,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 2227: 'Jeffrey' (Brady, NE, Lincoln)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=Platte River; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Nebraska Public Power District; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=21.60 MW.
+- Generator types (top counts): Hydroelectric Turbine (2)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (2)
+- Generator type age detail: Hydroelectric Turbine ages(>25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+2453,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 2453: 'Carlsbad' (Carlsbad, NM, Eddy)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=69.0; transmission_owner=Southwestern Public Service Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+7082,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7082: 'Harry Allen' (Las Vegas, NV, Clark)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Nevada Power Company; water_source=Wells; primary_purpose_naics=22; grid_voltage_kv=525.0; transmission_owner=Nevada Power Co; energy_storage=N; ash_impoundment_lined=X
+- Generators: 5 assets; total_nameplate_capacity=745.00 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (2), Gas Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): 11-25 (4), >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (5)
+- Generator energy sources (top): Natural Gas (5)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(11-25:2); Gas Turbine ages(11-25:1, >25:1); Combined Cycle Steam Turbine ages(11-25:1)
+- Emissions controls: 2 device assets.
+- Pollutants covered (device counts by non-empty control IDs): NOx (2)
+- Control device types (top counts): Selective catalytic reduction (2)
+- Control age buckets (overall): 11-25 (2)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Control type age detail: Selective catalytic reduction ages(11-25:2)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+7307,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7307: 'Redding Power' (Redding, CA, Shasta)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Balancing Authority of Northern California; water_source=City Of Redding; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=City of Redding - (CA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 6 assets; total_nameplate_capacity=183.10 MW.
+- Generator types (top counts): Gas Turbine (3), Combined Cycle Combustion Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): >25 (4), 11-25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (6)
+- Generator energy sources (top): Natural Gas (6)
+- Generator type age detail: Gas Turbine ages(>25:3); Combined Cycle Combustion Turbine ages(11-25:2); Combined Cycle Steam Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+7955,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 7955: 'Elk City Station' (Bennington, NE, Douglas)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Omaha Public Power District; energy_storage=N; ash_impoundment_lined=X
+- Generators: 8 assets; total_nameplate_capacity=6.40 MW.
+- Generator types (top counts): Internal Combustion Engine (8)
+- Generator age buckets (overall): 11-25 (8)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (7),  (1)
+- Generator energy sources (top): Landfill Gas (8)
+- Generator type age detail: Internal Combustion Engine ages(11-25:8)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+8037,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 8037: 'Clifton' (Clifton, KS, Washington)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=Wells; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Sunflower Electric Power Corp; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=87.50 MW.
+- Generator types (top counts): Gas Turbine (1), Internal Combustion Engine (1)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1), Standby (or inactive reserve); i.e., not normally used, but available for service (1)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (1), Natural Gas (1)
+- Generator type age detail: Gas Turbine ages(>25:1); Internal Combustion Engine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+10108,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10108: 'Hampton Facility' (Hampton, NH, Rockingham)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=313; grid_voltage_kv=34.5; transmission_owner=Unitil Energy Systems; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Gas Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Natural Gas (1)
+- Generator type age detail: Gas Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+10155,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10155: 'Brasfield' (Petersburg, VA, Chesterfield)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; water_source=Appomattox River; primary_purpose_naics=22; grid_voltage_kv=34.0; transmission_owner=Virginia Electric & Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.90 MW.
+- Generator types (top counts): Hydroelectric Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (1)
+- Generator type age detail: Hydroelectric Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+10491,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10491: 'Mead Rumford Cogen' (Rumford, ME, Oxford)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; water_source=Androscoggin River; primary_purpose_naics=322122; grid_voltage_kv=13.8; transmission_owner=Central Maine Power Co; energy_storage=N; ash_impoundment_status=Operating - in service (commercial operation); ash_impoundment_present=Y; ash_impoundment_lined=Y
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+10504,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10504: 'Amalgamated Sugar Twin Falls' (Twin Falls, ID, Twin Falls)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Idaho Power Company; water_source=Rock Creek; primary_purpose_naics=311; grid_voltage_kv=12.0; transmission_owner=Idaho Power Co; energy_storage=N; ash_impoundment_status=Operating - in service (commercial operation); ash_impoundment_present=Y; ash_impoundment_lined=Y
+- Generators: 3 assets; total_nameplate_capacity=10.20 MW.
+- Generator types (top counts): Steam Turbine (3)
+- Generator age buckets (overall): >25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2),  (1)
+- Generator energy sources (top): Natural Gas (3)
+- Generator type age detail: Steam Turbine ages(>25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+10733,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 10733: 'Santa Maria Cogen Plant' (Santa Maria, CA, Santa Barbara)
+- Plant categorical attributes: sector=Independent Power Producer, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Wells; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+50329,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 50329: 'West Point Treatment Plant' (Seattle, WA, King)
+- Plant categorical attributes: sector=Commercial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Seattle City Light; primary_purpose_naics=22132; grid_voltage_kv=13.8; transmission_owner=City of Seattle - (WA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=4.60 MW.
+- Generator types (top counts): Internal Combustion Engine (2)
+- Generator age buckets (overall): 11-25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Other Biomass Gas (including digester gas, methane, and other biomass gases; specify in SCHEDULE 7) (2)
+- Generator type age detail: Internal Combustion Engine ages(11-25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+50663,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 50663: 'Covanta Alexandria/Arlington Energy' (Alexandria, VA, Alexandria City)
+- Plant categorical attributes: sector=Commercial, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; water_source=Municipality; primary_purpose_naics=562213; grid_voltage_kv=13.8; transmission_owner=Virginia Electric & Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=29.00 MW.
+- Generator types (top counts): Steam Turbine (2)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Municipal Solid Waste (2)
+- Generator type age detail: Steam Turbine ages(>25:2)
+- Emissions controls: 12 device assets.
+- Pollutants covered (device counts by non-empty control IDs): Hg (6), NOx (3), PM (3), SO2 (3)
+- Control device types (top counts): Activated carbon injection system (3), Spray dryer type / dry FGD / semi-dry FGD (3), Selective noncatalytic reduction (3), Baghouse (fabric filter), pulse (3)
+- Control age buckets (overall): >25 (12)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (12)
+- Control type age detail: Activated carbon injection system ages(>25:3); Spray dryer type / dry FGD / semi-dry FGD ages(>25:3); Selective noncatalytic reduction ages(>25:3); Baghouse (fabric filter), pulse ages(>25:3)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+50707,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 50707: 'JM Shafer Generating Station' (Ft. Lupton, CO, Weld)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Public Service Company of Colorado; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Public Service Co of Colorado; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 7 assets; total_nameplate_capacity=396.90 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (5), Combined Cycle Steam Turbine (2)
+- Generator age buckets (overall): >25 (7)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (7)
+- Generator energy sources (top): Natural Gas (7)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(>25:5); Combined Cycle Steam Turbine ages(>25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+50896,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 50896: 'S E Hazelton A' (Hazelton, ID, Jerome)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Idaho Power Company; water_source=North Side Canal; primary_purpose_naics=22; grid_voltage_kv=138.0; transmission_owner=Idaho Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=8.70 MW.
+- Generator types (top counts): Hydroelectric Turbine (3)
+- Generator age buckets (overall): >25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (3)
+- Generator type age detail: Hydroelectric Turbine ages(>25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+50964,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 50964: 'Amedee Geothermal Venture I' (Amedee, CA, Lassen)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Well; primary_purpose_naics=22; grid_voltage_kv=60.0; transmission_owner=Pacific Gas & Electric Co; energy_storage=N; ash_impoundment_lined=X
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54333,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54333: 'Bucknell University' (Lewisburg, PA, Union)
+- Plant categorical attributes: sector=Commercial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; water_source=Municipality; primary_purpose_naics=611; grid_voltage_kv=12.47; transmission_owner=Citizens Electric Co - (PA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=5.90 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (1), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): >25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (2), Natural Gas (2)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(>25:1); Combined Cycle Steam Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54341,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54341: 'Four Mile Hydropower Project' (Alpena, MI, Alpena)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; water_source=Thunder Bay River; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Alpena Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 4 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Hydroelectric Turbine (4)
+- Generator age buckets (overall): >25 (3), 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (4)
+- Generator energy sources (top): Water at a Conventional Hydroelectric Turbine, and water used in Wave Buoy Hydrokinetic Technology, Current Hydrokinetic Technology, and Tidal Hydrokinetic Technology (4)
+- Generator type age detail: Hydroelectric Turbine ages(11-25:1, >25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54656,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54656: 'International Paper Riegelwood Mill' (Riegelwood, NC, Columbus)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Progress East; water_source=Cape Fear River; primary_purpose_naics=32213; grid_voltage_kv=13.8; transmission_owner=Duke Energy Progress - (NC); energy_storage=N; ash_impoundment_status=Operating - in service (commercial operation); ash_impoundment_present=Y; ash_impoundment_lined=N
+- Generators: 2 assets; total_nameplate_capacity=84.00 MW.
+- Generator types (top counts): Steam Turbine (2)
+- Generator age buckets (overall): <=10 (1), >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Black Liquor (2), Natural Gas (2), Residual Fuel Oil (incl. Nos. 5 & 6 fuel oils, and bunker C fuel oil) (2), Wood/Wood Waste Solids (incl. paper pellets, railroad ties, utility poles, wood chips, bark, and wood waste solids) (2)
+- Generator type age detail: Steam Turbine ages(<=10:1, >25:1)
+- Emissions controls: 6 device assets.
+- Pollutants covered (device counts by non-empty control IDs): PM (4), SO2 (2)
+- Control device types (top counts): Electrostatic precipitator, cold side, without flue gas conditioning (2), Multiple cyclone (2), Venturi type (wet) scrubber (2)
+- Control age buckets (overall): >25 (6)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (6)
+- Control type age detail: Electrostatic precipitator, cold side, without flue gas conditioning ages(>25:2); Multiple cyclone ages(>25:2); Venturi type (wet) scrubber ages(>25:2)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54723,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54723: 'I 95 Landfill Phase II' (Lorton, VA, Fairfax)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=34.0; transmission_owner=Virginia Electric & Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 4 assets; total_nameplate_capacity=3.20 MW.
+- Generator types (top counts): Internal Combustion Engine (4)
+- Generator age buckets (overall): >25 (4)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (4)
+- Generator energy sources (top): Landfill Gas (4)
+- Generator type age detail: Internal Combustion Engine ages(>25:4)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54851,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54851: 'MMSD Jones Island Wastewater' (Milwaukee, WI, Milwaukee)
+- Plant categorical attributes: sector=Commercial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22132; grid_voltage_kv=26.4; transmission_owner=Wisconsin Electric Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 4 assets; total_nameplate_capacity=31.30 MW.
+- Generator types (top counts): Gas Turbine (4)
+- Generator age buckets (overall): 11-25 (3), >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (4)
+- Generator energy sources (top): Natural Gas (4), Landfill Gas (3), Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (1)
+- Generator type age detail: Gas Turbine ages(11-25:3, >25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+54855,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 54855: 'Mars Snackfood US' (Chicago, IL, Cook)
+- Plant categorical attributes: sector=Industrial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=311; grid_voltage_kv=12.4; transmission_owner=Commonwealth Edison Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=3.50 MW.
+- Generator types (top counts): Gas Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix:  (1)
+- Generator energy sources (top): Natural Gas (1)
+- Generator type age detail: Gas Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+55164,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 55164: 'Bluegrass Generating Station' (LaGrange, KY, Oldham)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; water_source=Oldham County Water District; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=Louisville Gas & Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=624.00 MW.
+- Generator types (top counts): Gas Turbine (3)
+- Generator age buckets (overall): 11-25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (3), Natural Gas (3)
+- Generator type age detail: Gas Turbine ages(11-25:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+55225,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 55225: 'Oneta Energy Center' (Broken Arrow, OK, Wagoner)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=Public Service Co of Oklahoma; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 6 assets; total_nameplate_capacity=1214.00 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (4), Combined Cycle Steam Turbine (2)
+- Generator age buckets (overall): 11-25 (6)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (6)
+- Generator energy sources (top): Natural Gas (6)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(11-25:4); Combined Cycle Steam Turbine ages(11-25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+55563,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 55563: 'Julia Hills LLC' (Hendricks, MN, Lincoln)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.90 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+55935,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 55935: 'Drews Generating Facility' (Colton, CA, San Bernardino)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=66.0; transmission_owner=City of Colton - (CA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 4 assets; total_nameplate_capacity=44.80 MW.
+- Generator types (top counts): Gas Turbine (4)
+- Generator age buckets (overall): 11-25 (4)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (4)
+- Generator energy sources (top): Natural Gas (4)
+- Generator type age detail: Gas Turbine ages(11-25:4)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+56004,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 56004: 'Mount Clinton' (Harrisonburg, VA, Rockingham)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=23.0; transmission_owner=City of Harrisonburg - (VA); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 6 assets; total_nameplate_capacity=24.00 MW.
+- Generator types (top counts): Internal Combustion Engine (5), Gas Turbine (1)
+- Generator age buckets (overall): 11-25 (5), >25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (6)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (6)
+- Generator type age detail: Internal Combustion Engine ages(11-25:5); Gas Turbine ages(>25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+56488,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 56488: 'Smoky Hills Wind Project Phase I' (Lincoln, KS, Lincoln)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Westar Energy Inc; energy_storage=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=100.80 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+56806,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 56806: 'Cedar Bayou 4' (Eldon, TX, Chambers)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Texas Regional Entity; balancing_authority=Electric Reliability Council of Texas, Inc.; water_source=Cedar Bayou; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=CenterPoint Energy; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=535.50 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): 11-25 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Natural Gas (3)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(11-25:2); Combined Cycle Steam Turbine ages(11-25:1)
+- Emissions controls: 2 device assets.
+- Pollutants covered (device counts by non-empty control IDs): NOx (2)
+- Control device types (top counts): Selective catalytic reduction (2)
+- Control age buckets (overall): 11-25 (2)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Control type age detail: Selective catalytic reduction ages(11-25:2)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+57174,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 57174: 'Colorado Highlands Wind' (Fleming, CO, Logan)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Western Area Power Administration - Rocky Mountain Region; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=WAPA-- Western Area Power Administration; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=96.10 MW.
+- Generator types (top counts): Onshore Wind Turbine (2)
+- Generator age buckets (overall): 11-25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Wind (2)
+- Generator type age detail: Onshore Wind Turbine ages(11-25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+57443,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 57443: 'Pine Tree Acres WM LFGTE' (Lenox, MI, Macomb)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=120.0; transmission_owner=ITC Transmission; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 8 assets; total_nameplate_capacity=12.80 MW.
+- Generator types (top counts): Internal Combustion Engine (8)
+- Generator age buckets (overall): 11-25 (8)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (8)
+- Generator energy sources (top): Landfill Gas (8)
+- Generator type age detail: Internal Combustion Engine ages(11-25:8)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+57750,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 57750: 'Maple Solar' (Vineland, NJ, Cumberland)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=13.2; transmission_owner=Public Service Elec & Gas Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=2.40 MW.
+- Generator types (top counts): Solar Photovoltaic (2)
+- Generator age buckets (overall): 11-25 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Solar (2)
+- Generator type age detail: Solar Photovoltaic ages(11-25:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+57910,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 57910: 'Centennial Generating Station' (Moorhead, MN, Clay)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=City of Moorhead - (MN); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 5 assets; total_nameplate_capacity=11.50 MW.
+- Generator types (top counts): Internal Combustion Engine (5)
+- Generator age buckets (overall): 11-25 (5)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (5)
+- Generator energy sources (top): Distillate Fuel Oil (including diesel, No. 1, No. 2, and No. 4 fuel oils) (5)
+- Generator type age detail: Internal Combustion Engine ages(11-25:5)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+57998,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 57998: 'Twin Ridges Wind Farm' (Meyersdale, PA, Somerset)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=138.0; transmission_owner=The Potomac Edison Company; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=139.40 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+58609,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 58609: 'Industry Solar Power Generation Station' (Adelanto, CA, San Bernardino)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Southern California Edison Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.50 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+58646,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 58646: 'Stateline Solar' (Nipton, CA, San Bernardino)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Southern California Edison Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 7 assets; total_nameplate_capacity=299.50 MW.
+- Generator types (top counts): Solar Photovoltaic (7)
+- Generator age buckets (overall): 11-25 (4), <=10 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (7)
+- Generator energy sources (top): Solar (7)
+- Generator type age detail: Solar Photovoltaic ages(<=10:3, 11-25:4)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+58732,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 58732: 'Audrey Solar' (Shelby, NC, Cleveland)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Carolinas; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Duke Energy Carolinas, LLC; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=3.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59166,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59166: 'Bridgeport Disposal Solar Farm' (Gloucester, NJ, Gloucester)
+- Plant categorical attributes: sector=Commercial, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=562; grid_voltage_kv=12.47; transmission_owner=Atlantic City Electric Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.20 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59227,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59227: 'Optimum Wind 3 LLC' (Nevada, IA, Story)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=12.47; transmission_owner=Interstate Power and Light Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=3.00 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59383,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59383: 'East Kansas Agri-Energy, LLC' (Garnett, KS, Anderson)
+- Plant categorical attributes: sector=Industrial, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; water_source=City of Garnett; primary_purpose_naics=325; grid_voltage_kv=12.5; transmission_owner=Kansas City Power & Light Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Steam Turbine (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Waste heat not directly attributed to a fuel source (WH should only be reported when the fuel source is undetermined, and for combined cycle steam turbines that do not have supplemental firing.) (1)
+- Generator type age detail: Steam Turbine ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59424,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59424: 'IND Solar Farm (Phase IIA)' (Indianapolis, IN, Marion)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Indianapolis Power & Light Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=7.50 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59479,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59479: 'IMPA Frankton Solar Park' (Frankton, IN, Madison)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=12.47; transmission_owner=Town of Frankton - (IN); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59683,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59683: 'Foxconn Ohio' (Warren, OH, Trumbull)
+- Plant categorical attributes: sector=Industrial, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=336; grid_voltage_kv=4.17; transmission_owner=Ohio Edison Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=2.20 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59777,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59777: 'RGS-Rutland VNM SREC II Project (MA)' (Rutland, MA, Worcester)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Massachusetts Electric Co; energy_storage=N; ash_impoundment_present=N
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+59801,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 59801: 'IBM Southbury' (Southbury, CT, New Haven)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; water_source=Municipality; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Connecticut Light & Power Co; energy_storage=N; ash_impoundment_present=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60292,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60292: 'Whiteville Solar 2' (Whiteville, NC, Columbus)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Carolinas; primary_purpose_naics=22; transmission_owner=Duke Energy Progress - (NC); energy_storage=N; ash_impoundment_present=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60302,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60302: 'Keys Energy Center' (Brandywine, MD, Prince Georges)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; water_source=Mataponi Creek; primary_purpose_naics=22; grid_voltage_kv=525.0; transmission_owner=Potomac Electric Power Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=830.60 MW.
+- Generator types (top counts): Combined Cycle Combustion Turbine (2), Combined Cycle Steam Turbine (1)
+- Generator age buckets (overall): <=10 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Natural Gas (3)
+- Generator type age detail: Combined Cycle Combustion Turbine ages(<=10:2); Combined Cycle Steam Turbine ages(<=10:1)
+- Emissions controls: 2 device assets.
+- Pollutants covered (device counts by non-empty control IDs): NOx (2)
+- Control device types (top counts): Selective catalytic reduction (2)
+- Control age buckets (overall): <=10 (2)
+- Control operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Control type age detail: Selective catalytic reduction ages(<=10:2)
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60547,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60547: 'GMP Solar - Richmond' (Richmond, VT, Chittenden)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=12.47; transmission_owner=Green Mountain Power Corp; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.90 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60606,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60606: 'CMEEC - Hollyhock Solar' (Norwich, CT, New London)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=1.0; energy_storage=N; ash_impoundment_present=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60645,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60645: 'Javelina Wind Energy II, LLC' (MIRANDO, TX, Webb)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Texas Regional Entity; balancing_authority=Electric Reliability Council of Texas, Inc.; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=Electric Transmission Texas LLC; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=200.00 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60808,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60808: 'US Foods Solar' (Perth Amboy, NJ, Middlesex)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=0.48; transmission_owner=Public Service Elec & Gas Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=6.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): 11-25 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(11-25:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60830,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60830: 'Webster Holdco Solar CSG' (Webster, MN, Rice)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=13.2; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+60832,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 60832: 'Farmington Holdco Solar' (Farmington, MN, Dakota)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+61139,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 61139: 'Marmas Solar CSG' (St. Cloud, MN, Sherburne)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N; ash_impoundment_present=N
+- Generators: 4 assets; total_nameplate_capacity=4.00 MW.
+- Generator types (top counts): Solar Photovoltaic (4)
+- Generator age buckets (overall): <=10 (4)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (4)
+- Generator energy sources (top): Solar (4)
+- Generator type age detail: Solar Photovoltaic ages(<=10:4)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+61838,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 61838: 'Cleveland Thermal' (Cleveland, OH, Cuyahoga)
+- Plant categorical attributes: sector=Commercial, Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; water_source=Municipality; primary_purpose_naics=22133; grid_voltage_kv=4.16; transmission_owner=City of Cleveland - (OH); energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 2 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Steam Turbine (2)
+- Generator age buckets (overall): <=10 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Natural Gas (2)
+- Generator type age detail: Steam Turbine ages(<=10:2)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+61869,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 61869: 'Scenic Hill Solar III' (Clarksville, AR, Johnson)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Southwestern Power Administration; primary_purpose_naics=22; grid_voltage_kv=480.0; transmission_owner=Clarksville Light & Water Co; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+61984,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 61984: 'Solomon Forks Wind Project, LLC' (Colby, KS, Thomas)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=Sunflower Electric Power Corp; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 1 assets; total_nameplate_capacity=275.60 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+62488,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 62488: 'Prairie Queen Wind Farm' (Moran, KS, Allen)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Southwest Power Pool; primary_purpose_naics=22; grid_voltage_kv=161.0; transmission_owner=Kansas City Power & Light Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=199.30 MW.
+- Generator types (top counts): Onshore Wind Turbine (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Wind (1)
+- Generator type age detail: Onshore Wind Turbine ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+62627,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 62627: 'Wadesboro 4' (Wadesboro, NC, Anson)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Progress East; primary_purpose_naics=22; grid_voltage_kv=2.2; transmission_owner=Duke Energy Progress - (NC); energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=2.20 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+62687,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 62687: 'American Canyon Solar' (American Canyon, CA, Napa)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Pacific Gas & Electric Co.; energy_storage=N; ash_impoundment_present=N; ash_impoundment_lined=X
+- Generators: 3 assets; total_nameplate_capacity=3.00 MW.
+- Generator types (top counts): Solar Photovoltaic (3)
+- Generator age buckets (overall): <=10 (3)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (3)
+- Generator energy sources (top): Solar (3)
+- Generator type age detail: Solar Photovoltaic ages(<=10:3)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+62986,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 62986: 'Novel Kanewischer Solar CSG' (Waseca, MN, Waseca)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=480.0; transmission_owner=ALLETE, Inc.; energy_storage=N; ash_impoundment_present=N
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+63440,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 63440: 'Sun Streams 2' (Hassayampa, AZ, Maricopa)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=500.0; transmission_owner=Salt River Project; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=150.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+63522,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 63522: 'Hickory Park Solar Hybrid' (Camilla, GA, Mitchell)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Southern Company Services, Inc. - Trans; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Georgia Power Co; energy_storage=Y; ash_impoundment_present=N
+- Generators: 2 assets; total_nameplate_capacity=235.50 MW.
+- Generator types (top counts): Solar Photovoltaic (1), Battery Storage (1)
+- Generator age buckets (overall): <=10 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Electricity used for energy storage (1), Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1); Battery Storage ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+63595,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 63595: 'Lowry CSG2, LLC' (Glenwood, MN, Pope)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+64346,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 64346: 'Highland Solar South' (Lake Placid, FL, Highlands)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Florida Inc; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Duke Energy Florida, LLC; energy_storage=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+64421,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 64421: 'Sunvestment Energy Group NY 63 LLC' (East Syracuse, NY, Onondaga)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=New York Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=13.2; transmission_owner=Niagara Mohawk Power Corp.; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+64476,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 64476: 'Swansboro Solar, LLC' (Maysville, NC, Onslow)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Duke Energy Progress East; primary_purpose_naics=22; grid_voltage_kv=24.0; transmission_owner=Duke Energy Carolinas, LLC; energy_storage=N; ash_impoundment_present=N
+- Generators: 1 assets; total_nameplate_capacity=4.90 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+64595,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 64595: 'Bellisario Solar 3' (Lapeer, NY, Cortland)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=New York Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=New York State Elec & Gas Corp; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+64635,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 64635: 'Big Plain Solar, LLC' (London, OH, Madison)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=138.0; transmission_owner=American Transmission Systems Inc; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=196.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65084,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65084: 'Pitkin County Solar' (Aspen, CO, Pitkin)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=Western Area Power Administration - Rocky Mountain Region; primary_purpose_naics=22; grid_voltage_kv=24.9; transmission_owner=Holy Cross Electric Assn, Inc; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=5.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65448,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65448: 'SolarClub 10 LLC' (Monticello, MN, Wright)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Northern States Power Co - Minnesota; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65513,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65513: 'Baron Winds II' (Steuben, NY, Steuben)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=New York Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=New York State Elec & Gas Corp; energy_storage=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65562,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65562: 'Amazon Bakersfield 1 Solar Project' (Bakersfiled, CA, Kern)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Pacific Gas & Electric Co.; energy_storage=Y
+- Generators: 2 assets; total_nameplate_capacity=5.90 MW.
+- Generator types (top counts): Battery Storage (1), Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (2)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (2)
+- Generator energy sources (top): Electricity used for energy storage (1), Solar (1)
+- Generator type age detail: Battery Storage ages(<=10:1); Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65653,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65653: 'TES Rowtier' (Westminster, MA, Worcester)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=Massachusetts Electric Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=3.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65657,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65657: 'San Jacinto Grid, LLC' (Banning, CA, Riverside)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Western Systems Coordinating Council; balancing_authority=California Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=115.0; transmission_owner=Southern California Edison Co; energy_storage=Y
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65862,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65862: 'Big Juniper Solar' (TBD, FL, Santa Rosa)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Florida Power & Light Company; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Florida Power & Light Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=74.50 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+65994,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 65994: 'Polk County GA S1, LLC' (Cedartown, GA, Polk)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Southern Company Services, Inc. - Trans; primary_purpose_naics=22; grid_voltage_kv=12.0; transmission_owner=Georgia Power Co; energy_storage=N; ash_impoundment_present=N
+- Generators: 1 assets; total_nameplate_capacity=3.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66079,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66079: 'Solar Star Urbana Landfill Central' (Urbana, IL, Champaign)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=12.47; transmission_owner=Ameren Illinois Company; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.90 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66297,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66297: 'Alamo 7 BESS 1' (McCarney, TX, Haskell)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Texas Regional Entity; balancing_authority=Electric Reliability Council of Texas, Inc.; primary_purpose_naics=22; grid_voltage_kv=138.0; transmission_owner=AEP Texas North Company; energy_storage=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66741,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66741: 'Richmond Hill' (Richmond, ME, Sagadahoc)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=12.5; transmission_owner=Central Maine Power Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.80 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66828,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66828: 'FFP - NY Game Farm' (Dexter, NY, Jefferson)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=New York Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=480.0; transmission_owner=Niagara Mohawk Power Corp.; energy_storage=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66846,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66846: 'Jogee Road Solar' (MIddleton, NY, Orange)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=New York Independent System Operator; primary_purpose_naics=22; grid_voltage_kv=13.2; transmission_owner=Orange & Rockland Utils Inc; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=2.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+66859,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 66859: 'Orion I Solar Project' (Burlington, TX, Milam)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Texas Regional Entity; balancing_authority=Electric Reliability Council of Texas, Inc.; primary_purpose_naics=22; grid_voltage_kv=345.0; transmission_owner=Oncor Electric Delivery Company LLC; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=200.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67216,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67216: 'Shifting Sands Solar, LLC' (Ridgeway, VA, Henry)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Virginia Electric & Power Co; energy_storage=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67519,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67519: 'Fayetteville Public Schools (SWEPCO)' (Booneville, AR, Logan)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=12.5; transmission_owner=Southwestern Electric Power Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=4.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67704,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67704: 'Rock County Customer Hosted Solar' (Janesville, WI, Rock)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Midwest Reliability Organization; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=24.9; transmission_owner=Wisconsin Power & Light Co; energy_storage=N; ash_impoundment_present=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67724,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67724: 'Antigo-Forrest Street Solar Project' (Antigo, WI, Langlade)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=24.9; transmission_owner=Wisconsin Electric Power Co; energy_storage=N; ash_impoundment_present=N
+- Generators: 1 assets; total_nameplate_capacity=6.00 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67744,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67744: 'Dynamic Energy CT STAG' (Milford, CT, New Haven)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Northeast Power Coordinating Council; balancing_authority=ISO New England Inc.; primary_purpose_naics=22; grid_voltage_kv=13.8; transmission_owner=United Illuminating Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=1.50 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67759,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67759: 'Trenton Channel Energy Center' (Trenton, MI, Wayne)
+- Plant categorical attributes: sector=Electric Utility; regulatory_status=Regulated; nerc_region=Reliability First Corporation; balancing_authority=Midcontinent Independent Transmission System Operator, Inc..; primary_purpose_naics=22; grid_voltage_kv=120.0; transmission_owner=International Transmission Company; energy_storage=Y
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67844,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67844: 'Hidden Lakes' (League City, TX, Galveston)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Texas Regional Entity; balancing_authority=Electric Reliability Council of Texas, Inc.; primary_purpose_naics=22; grid_voltage_kv=12.47; transmission_owner=Texas-New Mexico Power Co; energy_storage=Y
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+67846,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 67846: 'Rivanna Solar' (Charlottesville, VA, Albemarle)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Reliability First Corporation; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=34.5; transmission_owner=Virginia Electric & Power Co; energy_storage=N
+- Generators: 1 assets; total_nameplate_capacity=13.30 MW.
+- Generator types (top counts): Solar Photovoltaic (1)
+- Generator age buckets (overall): <=10 (1)
+- Generator operating status mix: Operating (in commercial service or out of service less than 365 days) (1)
+- Generator energy sources (top): Solar (1)
+- Generator type age detail: Solar Photovoltaic ages(<=10:1)
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
+68197,silver,"<|system|>
+You are a power-plant data analyst. Write for a technical audience. Use ONLY the provided CONTEXT. Do not invent equipment, pollutants, capacities, counts, or dates. Prefer concrete statements using the given counts and age buckets. Output must be a markdown bullet list. If some information is missing in CONTEXT, omit it rather than guessing.
+<|end|>
+<|user|>
+Preset: silver
+
+CONTEXT (plant-by-plant structured facts):
+- Plant ID 68197: 'Rocky Forge Wind' (Eagle Rock, VA, Botetourt)
+- Plant categorical attributes: sector=Independent Power Producer, Non-Combined Heat and Power; regulatory_status=Non-regulated; nerc_region=Southeastern Electric Reliability Council; balancing_authority=PJM Interconnection, LLC; primary_purpose_naics=22; grid_voltage_kv=230.0; transmission_owner=Virginia Electric & Power Co; energy_storage=N; ash_impoundment_present=N
+- Generators: no generator rows found for this plant in the input data.
+- Emissions controls: no emissions control rows found for this plant in the input data.
+
+TASK:
+1) Produce 6-12 concise markdown bullets describing the plant.
+2) Cover: plant categorical attributes; generator fleet composition (types, counts, age buckets, and status mix); 3) Cover emissions controls (device types, pollutants covered, age buckets, and status mix).
+4) Use the facts exactly as stated in CONTEXT; no speculation.
+5) Start every bullet with '-' and do not include headings or code fences.
+<|end|>
+<|assistant|>",
